@@ -24,7 +24,7 @@ I'm a self-taught developer and visual communication design student, building ou
 
 My interests and work cover:
 
-🖥️ Frontend & Portfolio Engineering.... 🤖 AI Routing & Local LLM Tooling.... 🔧 DevOps Automation.... 🎨 Design & Branding.... 📱 Telegram Bot Systems.... 🧠 Computer Vision Experiments
+Frontend & Portfolio Engineering....  AI Routing & Local LLM Tooling.... DevOps Automation.... Design & Branding.... Telegram Bot Systems.... Computer Vision Experiments
 
 I like building things that are mine end-to-end — from the UI down to the infra that keeps it running.
 
@@ -77,13 +77,13 @@ I like building things that are mine end-to-end — from the UI down to the infr
 
 ---
 
-### 🚀 What I'm Building
+### What I'm Building
 
-- 🌐 **Personal Portfolio (Vue.js)** — active dev hub, custom animations, self-hosted AI chatbot widget, live GitHub contributions view
-- 🧩 **9Router** — a local AI routing proxy connecting my own models into tools like `opencode`
-- 🤖 **Telegram DevOps Bot** — remote control system to manage, restart, and deploy my projects straight from Telegram
-- 👋 **Hand Tracking** — Python + OpenCV + MediaPipe experiments with live phone-camera streaming
-- 🖤 **attics.std** — my own streetwear/graphic design brand, full website live at [atticsstd.vercel.app](https://atticsstd.vercel.app/)
+- **Personal Portfolio (Vue.js)** — active dev hub, custom animations, self-hosted AI chatbot widget, live GitHub contributions view
+- **9Router** — a local AI routing proxy connecting my own models into tools like `opencode`
+- **Telegram DevOps Bot** — remote control system to manage, restart, and deploy my projects straight from Telegram
+- **Hand Tracking** — Python + OpenCV + MediaPipe experiments with live phone-camera streaming
+- **attics.std** — my own streetwear/graphic design brand, full website live at [atticsstd.vercel.app](https://atticsstd.vercel.app/)
 
 ---
 
@@ -113,7 +113,7 @@ Advanced JavaScript & Vue ecosystem tooling · Local LLM infrastructure · DevOp
 
 ### 🌍 Languages
 
-🇮🇩 Indonesian — Native &nbsp;·&nbsp; 🇬🇧 English — Working Proficiency
+Indonesian — Native &nbsp;·&nbsp;  English — Working Proficiency
 
 ### 📫 Let's Connect
 

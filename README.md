@@ -77,16 +77,6 @@ I like building things that are mine end-to-end — from the UI down to the infr
 
 ---
 
-### What I'm Building
-
-- **Personal Portfolio (Vue.js)** — active dev hub, custom animations, self-hosted AI chatbot widget, live GitHub contributions view
-- **9Router** — a local AI routing proxy connecting my own models into tools like `opencode`
-- **Telegram DevOps Bot** — remote control system to manage, restart, and deploy my projects straight from Telegram
-- **Hand Tracking** — Python + OpenCV + MediaPipe experiments with live phone-camera streaming
-- **attics.std** — my own streetwear/graphic design brand, full website live at [atticsstd.vercel.app](https://atticsstd.vercel.app/)
-
----
-
 ### 🐍 GitHub Contribution Snake
 
 <p align="center">
